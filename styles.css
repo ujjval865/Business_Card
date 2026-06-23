@@ -1,0 +1,84 @@
+/* Google Font Alternative (Web Safe + Modern) */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  /* Beautiful Gradient Background */
+  background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+}
+
+/* Main Card */
+.card {
+  width: 450px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+  color: white;
+
+  /* Glass Effect */
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: all 0.4s ease;
+}
+
+/* Card Hover */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Profile Image */
+.avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.7);
+  transition: all 0.4s ease;
+}
+
+/* Image Hover */
+.avatar:hover {
+  transform: rotate(5deg) scale(1.08);
+  border-color: #22d3ee;
+}
+
+/* Text Section */
+.info {
+  flex: 1;
+}
+
+.info h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #38bdf8;
+}
+
+.info p {
+  margin: 12px 0;
+  font-size: 1.1rem;
+  color: #e2e8f0;
+}
+
+.info h2 {
+  margin: 0;
+  color: #94a3b8;
+  font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+    width: 90%;
+  }
+}
